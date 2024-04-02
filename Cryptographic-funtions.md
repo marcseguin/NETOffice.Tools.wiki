@@ -1,7 +1,8 @@
-The cryptographic functions ease the day-to-day working with certificates and encryption or decryption of text
+The cryptographic functions ease the day-to-day working with certificates and encryption or decryption of text.
 # Read-Certificate
 ## Purpose
-The function reads a X509-certificate with its public key from a file
+The function reads a X509-certificate with its public key from a file.
+
 ## Parameter
 
 | Parameter | Type | Remark |
@@ -12,19 +13,25 @@ The function reads a X509-certificate with its public key from a file
 ## Return value
 X509Certificate2 ([System.Security.Cryptography.X509Certificates.X509Certificate2](https://learn.microsoft.com/de-de/dotnet/api/system.security.cryptography.x509certificates.x509certificate2))
 
-
-`Read-Certificate -FilePath <Path/To/File>`
-## Example
+## Example 1
 `$cert=Read-Certificate -FilePath './publicKey.cer'`
 
-`Read-Certificate -Base64Certificate <Base64 encoded Certificate>`
-## Example
+## Example 2
 `$cert=Read-Certificate -Base64Certificate $Base64cert`
 
 # ConvertTo-EncryptedText
+## Purpose
 The function encrypts a clear text into an encrypted text using the public key of a X509-certificate. The encrypted text is BASE64-encoded.
 
-`ConvertTo-EncryptedText -ClearText=<Text to be encrypted> -Certificate <X509-Certificate>`
+## Parameter
+| Parameter | Type | Remark |
+|-----------|------|--------|
+|ClearTExt|String|String to be encrypted|
+|Certificate |X509Certificate2 |Certificate for encryption|
+
+## Return value
+String ([System.String](https://learn.microsoft.com/de-de/dotnet/api/system.string))
+
 ## Example
 **First you may want to create  a self signed certificate and export it with its private key to `<./publicKey.cer>`. The output is a only a sample!**
 ```
