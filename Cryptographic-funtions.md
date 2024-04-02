@@ -33,7 +33,7 @@ The function encrypts a clear text into an encrypted text using the public key o
 String ([System.String](https://learn.microsoft.com/de-de/dotnet/api/system.string))
 
 ## Example
-**First you may want to create  a self signed certificate and export it with its private key to `<./publicKey.cer>`. The output is a only a sample!**
+**First you may want to [create  a self signed certificate](https://learn.microsoft.com/en-us/powershell/module/pki/new-selfsignedcertificate) and [export it](https://learn.microsoft.com/en-us/powershell/module/pki/export-certificate) to `<./publicKey.cer>`. The output is a only a sample!**
 ```
 $cert=Read-Certificate -FilePath './publicKey.cer'
 $EncryptedText=ConvertTo -ClearText 'Hello World' -Certificate $cert
