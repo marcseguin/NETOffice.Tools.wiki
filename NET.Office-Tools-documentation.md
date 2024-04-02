@@ -11,9 +11,9 @@ Currently the easiest way is to copy the subdirectory **NET.Office Tools** into 
 
 ## Provided functions
 The module provides functions for various usage
-- [Cryptograhic functions](crypto.md)
-- [Logging functions](docs/logging.md) 
-- [Diagnostic functions](docs/diagnostic.md)
-- [File functions](docs/file.md)
-- [Utility functions](docs/file.md)
+- [Cryptograhic functions](Cryptographic-funtions)
+- [Logging functions](Logging-functions) 
+- [Diagnostic functions](Diagnostic-functions)
+- [File functions](File-functions)
+- [Utility functions](Utility-functions)
 
