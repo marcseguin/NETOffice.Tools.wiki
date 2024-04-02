@@ -1,7 +1,19 @@
 The cryptographic functions ease the day-to-day working with certificates and encryption or decryption of text
 
+
 # Read-Certificate
+## Purpose
 The function reads a X509-certificate with its public key from a file
+# Parameter
+Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam.### Parameter
+| Parameter | Type | Remark |
+|-----------|------|--------|
+|FilePath   |String|Path to the certificate|
+|Base64Certificate |String|Base64 encoded certificate|
+
+## Return value
+X509Certificate2 ([System.Security.Cryptography.X509Certificates.X509Certificate2](https://learn.microsoft.com/de-de/dotnet/api/system.security.cryptography.x509certificates.x509certificate2))
+
 
 `Read-Certificate -FilePath <Path/To/File>`
 ## Example
