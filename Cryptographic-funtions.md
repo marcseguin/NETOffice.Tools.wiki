@@ -12,7 +12,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 |Base64Certificate |String|Base64 encoded certificate|
 
 ## Return value
-X509Certificate2 ([System.Security.Cryptography.X509Certificates.X509Certificate2](https://learn.microsoft.com/de-de/dotnet/api/system.security.cryptography.x509certificates.x509certificate2):target="_blank")
+X509Certificate2 ([System.Security.Cryptography.X509Certificates.X509Certificate2](https://learn.microsoft.com/de-de/dotnet/api/system.security.cryptography.x509certificates.x509certificate2:target="_blank"))
 
 
 `Read-Certificate -FilePath <Path/To/File>`
