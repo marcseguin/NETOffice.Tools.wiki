@@ -33,13 +33,14 @@ The function encrypts a clear text into an encrypted text using the public key o
 String ([System.String](https://learn.microsoft.com/de-de/dotnet/api/system.string))
 
 ## Example
-**First you may want to [create  a self signed certificate](https://learn.microsoft.com/en-us/powershell/module/pki/new-selfsignedcertificate) and [export it](https://learn.microsoft.com/en-us/powershell/module/pki/export-certificate) to `<./publicKey.cer>`. The output is a only a sample!**
+** Note: ** First you may want to [create  a self signed certificate](https://learn.microsoft.com/en-us/powershell/module/pki/new-selfsignedcertificate) and [export it](https://learn.microsoft.com/en-us/powershell/module/pki/export-certificate) to `<./publicKey.cer>`.
 ```
 $cert=Read-Certificate -FilePath './publicKey.cer'
 $EncryptedText=ConvertTo -ClearText 'Hello World' -Certificate $cert
 Write-Host $EncryptedText
 ```
-Output: `hPNDxSAO9LKsWP1Vc9S1gMgJGwAokOK/EV7LeVggmbwgAmZXnLcvID+Gsq1tEmLxQn2KZjYdSBqaZLR6TlbMD664+e8Qwuzhhc6HR2pQTl0+maG9DzqJa9imNIs7RhnEjDmZ+/u7TxrwiHrtkxBQSVOMpdmmKk7f5qKWC0Rt+Ov5HVxFztuoH0c50hW5vByUr6sJnhZZ2Ku42ZZobLJRHIbaTbVtLuZ9HMkLyTqUboelJDkI5SWbNNYNN1aJ3mWl2+TXHzOrvUv9oREw0KR/rdE92a8xehqHQqriJb4bH5x/hHcSyrGpO87dyCVAYCNxzZvke2F0yfVfX6K891S2gA==`
+Output (The output is a only a sample!):
+`hPNDxSAO9LKsWP1Vc9S1gMgJGwAokOK/EV7LeVggmbwgAmZXnLcvID+Gsq1tEmLxQn2KZjYdSBqaZLR6TlbMD664+e8Qwuzhhc6HR2pQTl0+maG9DzqJa9imNIs7RhnEjDmZ+/u7TxrwiHrtkxBQSVOMpdmmKk7f5qKWC0Rt+Ov5HVxFztuoH0c50hW5vByUr6sJnhZZ2Ku42ZZobLJRHIbaTbVtLuZ9HMkLyTqUboelJDkI5SWbNNYNN1aJ3mWl2+TXHzOrvUv9oREw0KR/rdE92a8xehqHQqriJb4bH5x/hHcSyrGpO87dyCVAYCNxzZvke2F0yfVfX6K891S2gA==`
 
 # ConverFrom-EncryptedText
 The function decrypts an encrypted text into an clear text using the private key of a X509-certificate. The encrypted text must be BASE64-encoded.
