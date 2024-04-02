@@ -1,11 +1,9 @@
 The cryptographic functions ease the day-to-day working with certificates and encryption or decryption of text
-
-
 # Read-Certificate
 ## Purpose
 The function reads a X509-certificate with its public key from a file
-# Parameter
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam.### Parameter
+## Parameter
+
 | Parameter | Type | Remark |
 |-----------|------|--------|
 |FilePath|String|Path to the certificate|
