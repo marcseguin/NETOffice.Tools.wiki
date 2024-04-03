@@ -75,9 +75,6 @@ The function decrypts an encrypted text into an clear text using the private key
 |EncryptedText|String|Base64 encoded encrypted Text|
 |Certificate |X509Certificate2 |Certificate for decryption (must have valid private Key ([HasPrivateKey](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2.hasprivatekey)=$true)|
 
-
-`ConvertFrom-EncryptedText -ClearText=<Text to be encrypted> -Certificate <X509-Certificate>`
-
 ## Example
 **The encrypted text and the certificate thumbprint are only examples and will never work in your setup.**
 ```
