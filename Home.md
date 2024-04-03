@@ -10,7 +10,8 @@ The module files are digitally signed and the signers certificate is part of the
 
 ## Installation
 
-Currently the easiest way is to copy the subdirectory **NET.Office Tools** into one of your powershell module directories (e.g. `%ProgramFiles%\WindowsPowerShell\Modules`).
+1) Currently the easiest way is to copy the subdirectory **NET.Office Tools** into one of your powershell module directories (e.g. `%ProgramFiles%\WindowsPowerShell\Modules`).
+2) (optional) import the signers certificate in a the certificate store *trusted publishers*.
 
 ## Provided functions
 The module provides functions for various usage
