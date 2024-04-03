@@ -1,7 +1,7 @@
 The cryptographic functions ease the day-to-day working with certificates and encryption or decryption of text.
 # Read-Certificate
 ## Purpose
-The function reads a X509-certificate with its public key from a file.
+The function reads a X509-certificate from a file of a base64-encoded certificate.
 
 ## Parameter
 
