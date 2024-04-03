@@ -66,14 +66,14 @@ Write-Host $EncryptedText
 Output (The output is a only a sample!):
 `hPNDxSAO9LKsWP1Vc9S1gMgJGwAokOK/EV7LeVggmbwgAmZXnLcvID+Gsq1tEmLxQn2KZjYdSBqaZLR6TlbMD664+e8Qwuzhhc6HR2pQTl0+maG9DzqJa9imNIs7RhnEjDmZ+/u7TxrwiHrtkxBQSVOMpdmmKk7f5qKWC0Rt+Ov5HVxFztuoH0c50hW5vByUr6sJnhZZ2Ku42ZZobLJRHIbaTbVtLuZ9HMkLyTqUboelJDkI5SWbNNYNN1aJ3mWl2+TXHzOrvUv9oREw0KR/rdE92a8xehqHQqriJb4bH5x/hHcSyrGpO87dyCVAYCNxzZvke2F0yfVfX6K891S2gA==`
 
-# ConverFrom-EncryptedText
+# ConvertFrom-EncryptedText
 ## Purpose
 The function decrypts an encrypted text into an clear text using the private key of a X509-certificate. The encrypted text must be BASE64-encoded.
 ## Parameter
 | Parameter | Type | Remark |
 |-----------|------|--------|
 |EncryptedText|String|Base64 encoded encrypted Text|
-|Certificate |X509Certificate2 |Certificate for decryption (must have valid private Key ((HasPrivateKey)[https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2.hasprivatekey]=$true)|
+|Certificate |X509Certificate2 |Certificate for decryption (must have valid private Key ([HasPrivateKey](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2.hasprivatekey)=$true)|
 
 
 `ConvertFrom-EncryptedText -ClearText=<Text to be encrypted> -Certificate <X509-Certificate>`
