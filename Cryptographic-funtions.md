@@ -19,6 +19,30 @@ X509Certificate2 ([System.Security.Cryptography.X509Certificates.X509Certificate
 ## Example 2
 `$cert=Read-Certificate -Base64Certificate $Base64cert`
 
+# Export-CertificateEx
+## Purpose
+The function exports a X509-certificate base64-encoded to a file and returns it as a base64-encoded string.
+
+## Parameter
+
+| Parameter | Type | Remark |
+|-----------|------|--------|
+|Certificate|X509Certificate2|Certificate to export|
+|FilePath|String|optional Path to a file|
+|Format|EnumCertificateFormatType|optional,currently only 'base64' is supported|
+
+## Return value
+String ([System.String](https://learn.microsoft.com/dotnet/api/system.string))
+
+## Example 1
+`$Base64String=Export-CertificateEx -Certificate $myCert -FilePath './mycert.pem'` -Format:Base64
+
+## Example 2
+`$Base64String=Export-CertificateEx -Certificate $myCert -Format:Base64
+
+
+
+
 # ConvertTo-EncryptedText
 ## Purpose
 The function encrypts a clear text into an encrypted text using the public key of a X509-certificate. The encrypted text is BASE64-encoded.
